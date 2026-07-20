@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "test:codex": "bash scripts/test/run_tests.sh",
+    "bench:cost-safety": "bash scripts/bench/cost_safety_eval.sh",
+    "bench:agent-payload": "bash scripts/bench/agent_payload_eval.sh",
+    "bench:agent-usage": "node scripts/bench/agent_usage_eval.mjs",
+    "bench:agent-cost": "node scripts/bench/agent_cost_eval.mjs",
+    "bench:agent-model": "node scripts/bench/codex_agent_ab_eval.mjs",
+    "bench:periodic-kpi": "bash scripts/bench/periodic_kpi.sh"
+  },
+  "devDependencies": {
+    "playwright": "^1.61.1"
+  }
+}

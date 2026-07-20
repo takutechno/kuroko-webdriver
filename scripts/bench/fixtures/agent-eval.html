@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KWD Agent Evaluation</title>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Fixture navigation" id="noise-navigation"></nav>
+    </header>
+
+    <main id="workspace">
+      <article id="release-notes">
+        <h1>Kuroko Release Candidate</h1>
+        <p>Release candidate status: <strong>READY-42</strong></p>
+        <p>Owner: Kuroko Team</p>
+      </article>
+
+      <form id="verification-form">
+        <label for="verification-code">Verification code</label>
+        <input id="verification-code" name="verification-code" autocomplete="off">
+        <button id="verify-release" type="submit">Verify release</button>
+      </form>
+
+      <output id="verification-result" aria-live="polite"></output>
+    </main>
+
+    <aside id="noise-content" aria-label="Unrelated archive"></aside>
+
+    <script>
+      const nav = document.querySelector("#noise-navigation");
+      const archive = document.querySelector("#noise-content");
+      for (let i = 1; i <= 80; i += 1) {
+        const link = document.createElement("a");
+        link.href = `#archive-${i}`;
+        link.textContent = `Archive navigation item ${i}`;
+        nav.append(link, document.createTextNode(" "));
+
+        const paragraph = document.createElement("p");
+        paragraph.id = `archive-${i}`;
+        paragraph.textContent = `Unrelated archived release ${i}: this content is intentionally noisy for deterministic payload measurement.`;
+        archive.append(paragraph);
+      }
+
+      document.querySelector("#verification-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const code = document.querySelector("#verification-code").value.trim();
+        document.querySelector("#verification-result").textContent =
+          code === "ALPHA-7"
+            ? "Verification complete: ALPHA-7"
+            : "Verification failed";
+      });
+    </script>
+  </body>
+</html>

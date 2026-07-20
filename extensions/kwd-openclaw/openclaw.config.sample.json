@@ -1,0 +1,39 @@
+{
+  "plugins": {
+    "load": {
+      "paths": [
+        "<repo-root>/extensions/kwd-openclaw"
+      ]
+    },
+    "allow": ["kwd-openclaw"],
+    "entries": {
+      "kwd-openclaw": {
+        "enabled": true,
+        "config": {
+          "bridgeBin": "<repo-root>/bin/kwd-openclaw",
+          "kwdBin": "<repo-root>/bin/kwd",
+          "allowActions": false,
+          "allowedTools": [
+            "search",
+            "goto",
+            "read_summary",
+            "read_xpath",
+            "extract_xpath",
+            "capture_xpath"
+          ],
+          "captureDir": "/tmp/kwd-openclaw-captures"
+        }
+      }
+    }
+  },
+  "tools": {
+    "allow": [
+      "search",
+      "goto",
+      "read_summary",
+      "read_xpath",
+      "extract_xpath",
+      "capture_xpath"
+    ]
+  }
+}

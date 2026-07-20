@@ -1,0 +1,22 @@
+{
+  "plugins": [
+    {
+      "id": "kwd-browser",
+      "type": "command",
+      "description": "Kuroko WebDriver bridge for generic browser actions",
+      "describe": {
+        "command": "./bin/kwd-openclaw",
+        "args": ["describe"]
+      },
+      "call": {
+        "command": "./bin/kwd-openclaw",
+        "args": ["call"]
+      },
+      "env": {
+        "KWD_BIN": "./bin/kwd",
+        "KWD_OPENCLAW_ALLOW_ACTIONS": "false",
+        "KWD_OPENCLAW_CAPTURE_DIR": "/tmp/kwd-openclaw-captures"
+      }
+    }
+  ]
+}

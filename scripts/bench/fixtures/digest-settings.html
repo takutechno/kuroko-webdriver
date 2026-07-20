@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><title>Digest Settings</title></head>
+  <body>
+    <main>
+      <section id="task-context">
+        <h1>Notification digest</h1>
+        <p>Current digest: <strong>daily</strong></p>
+      </section>
+      <form id="digest-form">
+        <label for="digest-interval">Digest interval</label>
+        <input id="digest-interval" autocomplete="off">
+        <button type="submit">Update digest</button>
+      </form>
+      <output id="task-result" aria-live="polite"></output>
+    </main>
+    <aside id="noise-content"></aside>
+    <script>
+      const noise = document.querySelector("#noise-content");
+      for (let i = 1; i <= 80; i += 1) {
+        const item = document.createElement("p");
+        item.textContent = `Notification audit entry ${i}: delivery completed using an unrelated historical preference.`;
+        noise.append(item);
+      }
+      document.querySelector("#digest-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const interval = document.querySelector("#digest-interval").value.trim();
+        document.querySelector("#task-result").textContent =
+          interval === "weekly" ? "Digest updated: weekly" : "Unsupported interval";
+      });
+    </script>
+  </body>
+</html>

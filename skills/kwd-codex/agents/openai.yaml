@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kuroko WebDriver"
+  short_description: "Use kwd for safe browser automation"
+  default_prompt: "Use $kwd-codex to inspect, act on, and verify this browser task safely."

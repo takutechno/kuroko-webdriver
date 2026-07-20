@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><title>Ticket Queue</title></head>
+  <body>
+    <main>
+      <section id="task-context">
+        <h1>Support queue</h1>
+        <p>Current queue: <strong>QUEUE-17</strong></p>
+      </section>
+      <form id="ticket-form">
+        <label for="ticket-id">Ticket ID</label>
+        <input id="ticket-id" autocomplete="off">
+        <button type="submit">Find ticket</button>
+      </form>
+      <output id="task-result" aria-live="polite"></output>
+    </main>
+    <aside id="noise-content"></aside>
+    <script>
+      const noise = document.querySelector("#noise-content");
+      for (let i = 1; i <= 80; i += 1) {
+        const item = document.createElement("p");
+        item.textContent = `Archived support case ${i}: closed after routine triage and retained for audit history.`;
+        noise.append(item);
+      }
+      document.querySelector("#ticket-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const id = document.querySelector("#ticket-id").value.trim();
+        document.querySelector("#task-result").textContent =
+          id === "CASE-204" ? "Ticket CASE-204: awaiting customer" : "Ticket not found";
+      });
+    </script>
+  </body>
+</html>

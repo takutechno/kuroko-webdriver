@@ -1,0 +1,32 @@
+# Binaries
+kwd
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+coverage.html
+
+# Node
+node_modules/
+*.log
+
+# Local screenshot artifacts
+screenshot.png
+test_viewport.png
+test_*.png
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea
+.vscode
+*.swp
+*~

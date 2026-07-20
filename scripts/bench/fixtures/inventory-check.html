@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><title>Inventory Console</title></head>
+  <body>
+    <main>
+      <section id="task-context">
+        <h1>Inventory lookup</h1>
+        <p>Active warehouse: <strong>WEST-3</strong></p>
+      </section>
+      <form id="inventory-form">
+        <label for="sku">Product code</label>
+        <input id="sku" autocomplete="off">
+        <button type="submit">Check stock</button>
+      </form>
+      <output id="task-result" aria-live="polite"></output>
+    </main>
+    <aside id="noise-content"></aside>
+    <script>
+      const noise = document.querySelector("#noise-content");
+      for (let i = 1; i <= 80; i += 1) {
+        const item = document.createElement("p");
+        item.textContent = `Historical inventory batch ${i}: reconciled quantity and supplier metadata for an unrelated warehouse.`;
+        noise.append(item);
+      }
+      document.querySelector("#inventory-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const sku = document.querySelector("#sku").value.trim();
+        document.querySelector("#task-result").textContent =
+          sku === "CABLE-9" ? "CABLE-9 stock: 28" : "Product not found";
+      });
+    </script>
+  </body>
+</html>

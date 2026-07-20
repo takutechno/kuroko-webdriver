@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">kwd mark</title>
+  <desc id="desc">A minimal black mask inspired by a kuroko stagehand.</desc>
+  <path d="M48 10c19.9 0 36 16.1 36 36S67.9 82 48 82 12 65.9 12 46 28.1 10 48 10Z" fill="#0f1115"/>
+  <path d="M48 10c19.9 0 36 16.1 36 36S67.9 82 48 82 12 65.9 12 46 28.1 10 48 10Z" fill="none" stroke="#d8dde6" stroke-width="2"/>
+  <path d="M23 43c9.2-8.8 18.2-13.2 25-13.2S63.8 34.2 73 43c-3.4 9.8-13.8 17-25 17S26.4 52.8 23 43Z" fill="#0f1115"/>
+  <path d="M30 44c4.7-4.7 9.4-7 13.1-7 2.8 0 4.3 1.1 4.3 3.1 0 3.4-4.3 7.4-12.4 7.4-2 0-3.6-.2-5-.5Z" fill="#f7fafc"/>
+  <path d="M66 44c-4.7-4.7-9.4-7-13.1-7-2.8 0-4.3 1.1-4.3 3.1 0 3.4 4.3 7.4 12.4 7.4 2 0 3.6-.2 5-.5Z" fill="#f7fafc"/>
+  <circle cx="40" cy="41" r="2.2" fill="#0f1115"/>
+  <circle cx="56" cy="41" r="2.2" fill="#0f1115"/>
+</svg>

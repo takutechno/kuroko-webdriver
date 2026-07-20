@@ -1,0 +1,65 @@
+{
+  "id": "kwd-openclaw",
+  "name": "Kuroko WebDriver Bridge",
+  "description": "Thin OpenClaw plugin that exposes Kuroko WebDriver browser tools via the kwd-openclaw bridge.",
+  "version": "0.1.0",
+  "skills": ["../../skills"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "kwdBin": {
+        "type": "string",
+        "description": "Absolute or repo-relative path to the kwd binary."
+      },
+      "bridgeBin": {
+        "type": "string",
+        "description": "Absolute or repo-relative path to the kwd-openclaw bridge binary."
+      },
+      "allowActions": {
+        "type": "boolean",
+        "description": "Whether action tools such as click and type may be exposed. Defaults to false."
+      },
+      "allowedTools": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Optional allowlist. When set, only these bridge tool names are registered."
+      },
+      "deniedTools": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Optional denylist. These bridge tool names are not registered."
+      },
+      "captureDir": {
+        "type": "string",
+        "description": "Directory used by capture_xpath for bridge-managed PNG files."
+      }
+    }
+  },
+  "uiHints": {
+    "kwdBin": {
+      "label": "kwd Binary",
+      "help": "Leave empty to use ../../bin/kwd relative to this repo when loading the plugin from the repo checkout."
+    },
+    "bridgeBin": {
+      "label": "kwd-openclaw Binary",
+      "help": "Leave empty to use ../../bin/kwd-openclaw relative to this repo when loading the plugin from the repo checkout."
+    },
+    "allowActions": {
+      "label": "Allow click/type",
+      "help": "When false, click and type are not registered by the plugin."
+    },
+    "allowedTools": {
+      "label": "Allowed Tools",
+      "help": "Optional explicit allowlist of bridge tool names."
+    },
+    "deniedTools": {
+      "label": "Denied Tools",
+      "help": "Optional explicit denylist of bridge tool names."
+    },
+    "captureDir": {
+      "label": "Capture Directory",
+      "help": "Directory for PNG captures created by capture_xpath."
+    }
+  }
+}

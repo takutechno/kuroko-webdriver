@@ -1,0 +1,8 @@
+.git
+.agent
+.DS_Store
+kwd
+bin/
+coverage.out
+test_*.png
+node_modules

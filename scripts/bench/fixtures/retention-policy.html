@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><title>Retention Policy</title></head>
+  <body>
+    <main>
+      <article id="task-context">
+        <h1>Data retention policy</h1>
+        <p>Retention period: <strong>45 days</strong></p>
+        <p id="task-result">Policy owner: Trust Team</p>
+      </article>
+    </main>
+    <aside id="noise-content"></aside>
+    <script>
+      const noise = document.querySelector("#noise-content");
+      for (let i = 1; i <= 80; i += 1) {
+        const item = document.createElement("p");
+        item.textContent = `Superseded policy appendix ${i}: obsolete schedules, contacts, and review notes unrelated to the active policy.`;
+        noise.append(item);
+      }
+    </script>
+  </body>
+</html>
